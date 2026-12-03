@@ -1,7 +1,8 @@
-<!-- Header Logo -->
-<p align="center">
-  <img src="./assets/acquanthr-logo.png" alt="AcquantHR - Quantifying Excellence" width="600" />
-</p>
+<!-- Header -->
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=48&duration=4000&pause=2000&color=1E9BD7&center=true&vCenter=true&repeat=false&width=500&height=70&lines=AcquantHR%E2%84%A2" alt="AcquantHR" />
+</h1>
+<p align="center"><i>Quantifying Excellence</i></p>
 
 <!-- Typing Animation -->
 <p align="center">
@@ -31,6 +32,7 @@
 - 👥 **Simplifying** workforce management for growing teams
 - ✅ **Making compliance smarter** — automated, accurate, and stress-free
 - ⚡ **Crafting** fast, scalable web apps with **Next.js** & **TypeScript**
+- ☕ **Powering** robust backends with **Spring Boot** & **Java**
 - 🌱 **Always learning** new tools to solve real business problems
 - 📫 **Reach me at:** [4urakesh1@gmail.com](mailto:4urakesh1@gmail.com)
 
@@ -42,7 +44,7 @@
 
 <p align="center">
   <a href="mailto:4urakesh1@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Email-4urakesh1%40gmail.com-D14836?style=for-the-badge" alt="Email" />
   </a>
   <a href="https://github.com/AcquantHR-02">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -54,7 +56,7 @@
 ## 💻 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,ts,react,js,nodejs,tailwind,html,css,git,github,vscode,vercel&perline=6" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=nextjs,ts,react,js,nodejs,tailwind,spring,java,html,css,git,github,vscode,vercel&perline=7" alt="Tech stack icons" />
 </p>
 
 <p align="center">
@@ -63,6 +65,8 @@
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -93,6 +97,7 @@
 | **HR Tech** | Smarter onboarding, attendance & payroll workflows |
 | **Compliance** | Automated statutory tracking, reminders & reports |
 | **Web Apps** | High-performance dashboards with Next.js + TypeScript |
+| **Backend** | Secure, scalable REST APIs with Spring Boot |
 
 ---
 
