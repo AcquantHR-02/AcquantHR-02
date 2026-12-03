@@ -1,6 +1,6 @@
-<!-- Header Banner -->
+<!-- Header Logo -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=AcquantHR&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=HR%20%26%20Compliance%20Tech%20%7C%20Compliance%20Made%20Smarter&descAlignY=58&descSize=18" alt="AcquantHR banner" />
+  <img src="./assets/acquanthr-logo.png" alt="AcquantHR - Quantifying Excellence" width="600" />
 </p>
 
 <!-- Typing Animation -->
@@ -27,7 +27,7 @@
 
 <img align="right" width="320" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
 
-- 🚀 **Building** HR & Compliance Tech
+- 🚀 **Building** HR & Compliance Tech at **AcquantHR**
 - 👥 **Simplifying** workforce management for growing teams
 - ✅ **Making compliance smarter** — automated, accurate, and stress-free
 - ⚡ **Crafting** fast, scalable web apps with **Next.js** & **TypeScript**
@@ -73,20 +73,15 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AcquantHR-02&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AcquantHR-02&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=AcquantHR-02&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AcquantHR-02&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AcquantHR-02&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" alt="GitHub trophies" />
+  <a href="https://github.com/AcquantHR-02?tab=repositories">
+    <img src="https://img.shields.io/badge/Public%20Repos-10-36BCF7?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+  <img src="https://img.shields.io/github/stars/AcquantHR-02?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&color=F7C948&logo=starship&logoColor=white" alt="Total stars" />
+  <img src="https://img.shields.io/github/followers/AcquantHR-02?label=Followers&style=for-the-badge&color=8B5CF6&logo=github&logoColor=white" alt="Followers" />
 </p>
 
 ---
@@ -106,7 +101,6 @@
   📧 Let's build something great together — <a href="mailto:4urakesh1@gmail.com">4urakesh1@gmail.com</a>
 </p>
 
-<!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
+  <img src="https://img.shields.io/badge/AcquantHR-Quantifying%20Excellence-1E9BD7?style=for-the-badge&labelColor=2E4A8B" alt="AcquantHR - Quantifying Excellence" />
 </p>
