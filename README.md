@@ -88,7 +88,7 @@
 
 ---
 
-## 🐍 Contribution Heatmap
+## 🐍 Contribution Snake
 
 <p align="center">
   <picture>
