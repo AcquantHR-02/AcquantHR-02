@@ -26,8 +26,6 @@
 
 ## 💫 About Me
 
-<img align="right" width="320" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
-
 - 🚀 **Building** HR & Compliance Tech at **AcquantHR**
 - 👥 **Simplifying** workforce management for growing teams
 - ✅ **Making compliance smarter** — automated, accurate, and stress-free
@@ -86,6 +84,18 @@
   </a>
   <img src="https://img.shields.io/github/stars/AcquantHR-02?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&color=F7C948&logo=starship&logoColor=white" alt="Total stars" />
   <img src="https://img.shields.io/github/followers/AcquantHR-02?label=Followers&style=for-the-badge&color=8B5CF6&logo=github&logoColor=white" alt="Followers" />
+</p>
+
+---
+
+## 🐍 Contribution Heatmap
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AcquantHR-02/AcquantHR-02/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AcquantHR-02/AcquantHR-02/output/snake-light.svg" />
+    <img alt="AcquantHR contribution snake" src="https://raw.githubusercontent.com/AcquantHR-02/AcquantHR-02/output/snake-dark.svg" width="100%" />
+  </picture>
 </p>
 
 ---
